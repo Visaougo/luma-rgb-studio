@@ -1,0 +1,19 @@
+# Dependencies and generated web build
+node_modules/
+dist/
+
+# Local runtime and packaged application artifacts
+.runtime/
+release/
+release-*/
+
+# Local configuration and logs
+.env
+.env.*
+!.env.example
+*.local
+*.log
+
+# Operating-system files
+.DS_Store
+Thumbs.db
